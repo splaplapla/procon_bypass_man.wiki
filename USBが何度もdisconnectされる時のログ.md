@@ -1,3 +1,5 @@
+再現方法が不明。コントローラーを変えたり、ラズパイ本体を取り替えても起きた。ケーブルも関係なさそう。今度ちゃんと検証する。
+
 ```
 Nov 27 21:14:25 ras1 kernel: usb 1-1.1: new full-speed USB device number 13 using xhci_hcd
 Nov 27 21:14:25 ras1 kernel: usb 1-1.1: New USB device found, idVendor=057e, idProduct=2009, bcdDevice= 2.00
